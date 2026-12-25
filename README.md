@@ -1,223 +1,232 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D0D0D,55:E10600,100:FFFFFF&height=230&section=header&text=AKASH%20V&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20ML%20Developer%20%E2%80%A2%20Data%20Science%20Enthusiast&descAlignY=62&descSize=16" width="100%"/>
+<img src="./banner.png" alt="A white robot head in front of a red sun, facing a red origami crane" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF3B3B&center=true&vCenter=true&width=700&lines=%F0%9F%A7%A0+Building+AI+Solutions;%E2%9A%A1+Machine+Learning+%7C+Deep+Learning+%7C+NLP;%F0%9F%A4%96+Agentic+AI+%7C+RAG+%7C+Computer+Vision;%F0%9F%9A%80+10%2B+Real-World+Projects+Shipped;%F0%9F%87%AF%F0%9F%87%B5+JLPT+N3+Certified;%F0%9F%92%BC+Open+to+Internships+%26+Entry-Level+Roles" alt="Typing SVG"/></a>
+# AKASH V
+
+**AI Engineer · ML Developer · Data Science Student**
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=EE0302&center=true&vCenter=true&width=700&lines=Building+AI+solutions;Machine+Learning+%7C+Deep+Learning+%7C+NLP;Agentic+AI+%7C+RAG+%7C+Computer+Vision;IoT+%2B+AI+for+real-world+problems;Open+to+internships+and+entry-level+roles" alt="What I do"/>
 
 <br/>
 
-![Status](https://img.shields.io/badge/%F0%9F%9F%A2_OPEN_TO_WORK-E10600?style=for-the-badge)
-![Projects](https://img.shields.io/badge/%F0%9F%9A%80_10%2B_PROJECTS-FFFFFF?style=for-the-badge)
-![JLPT](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_JLPT_N3-E10600?style=for-the-badge)
-![Batch](https://img.shields.io/badge/%F0%9F%8E%93_BATCH_2024--2028-FFFFFF?style=for-the-badge)
+![Open to work](https://img.shields.io/badge/OPEN_TO_WORK-EE0302?style=for-the-badge)
+![Projects](https://img.shields.io/badge/10%2B_PROJECTS-111111?style=for-the-badge)
+![JLPT](https://img.shields.io/badge/JLPT_N3-EE0302?style=for-the-badge)
+![Batch](https://img.shields.io/badge/BATCH_2024--2028-111111?style=for-the-badge)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A3FD1?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/akash-tech-ai)
+[![Gmail](https://img.shields.io/badge/Gmail-EE0302?style=flat-square&logo=gmail&logoColor=white)](mailto:akash.voffi@gmail.com)
+[![X](https://img.shields.io/badge/X-111111?style=flat-square&logo=x&logoColor=white)](https://x.com/px_Akash)
+[![Instagram](https://img.shields.io/badge/Instagram-111111?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/_.aakaashhhhh)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E10600,100:FFFFFF&height=2&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=EE0302&height=2" width="100%"/>
 
-## 👨‍💻 &nbsp;About Me
-
-<table>
-<tr>
-<td width="60%" valign="top">
+## 👨‍💻 About Me
 
 ```python
 akash = {
     "degree"   : "B.Tech in AI & Data Science (2024–2028)",
     "college"  : "Mahendra Engineering College (Autonomous)",
-    "focus"    : ["Machine Learning", "Deep Learning",
-                  "NLP", "Computer Vision", "Agentic AI"],
-    "stack"    : ["Python", "TensorFlow", "PyTorch", "OpenCV",
-                  "Transformers", "React", "Flask", "Supabase"],
-    "projects" : "10+ end-to-end AI/ML projects",
+    "focus"    : ["Machine Learning", "Deep Learning", "NLP",
+                  "Computer Vision", "Agentic AI"],
+    "learning" : ["RAG", "Agentic AI", "Reinforcement Learning"],
     "bonus"    : "JLPT N3 Certified 🇯🇵",
-    "status"   : "Seeking Internships & Entry-Level AI/ML Roles 🚀"
+    "status"   : "Seeking AI/ML internships and entry-level roles"
 }
 ```
 
-</td>
-<td width="40%" valign="top">
+### How I build
 
-🎯 **Focus** — ML · DL · NLP · CV<br/><br/>
-🏗️ **Building** — End-to-end AI apps<br/><br/>
-📚 **Learning** — RAG, Agentic AI & RL<br/><br/>
-🈶 **Language** — Japanese (N3)<br/><br/>
-🤝 **Looking for** — AI/ML internships
+```mermaid
+flowchart LR
+    A([Real problem]) --> B[Data]
+    B --> C[AI model]
+    C --> D[Web or IoT app]
+    D --> E([User])
+    E -. feedback .-> A
+    classDef red fill:#EE0302,stroke:#111111,color:#FFFFFF
+    classDef paper fill:#FEFDFA,stroke:#111111,color:#111111
+    class A,E red
+    class B,C,D paper
+```
+
+## 🏢 Experience
+
+| Period | Role | Company |
+| :-- | :-- | :-- |
+| May – Aug 2026 | Python Project Intern: Spam Detection, Skin Disease Classification, Django Book Store | **Cybernaut EdTech** |
+| Apr – May 2026 | AI/ML Intern | **Litz Tech** |
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=EE0302&height=2" width="100%"/>
+
+## 🆕 Latest Builds
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🛒 [AI Smart Shopping Cart](https://github.com/akashvoffi-design/Smart-Shopping-Cart-System)
+Camera and weight sensor must both agree before an item is added. Includes live total and UPI QR payment.
+
+`YOLOv11` `ESP32` `HX711` `Next.js` `Supabase`
+
+</td>
+<td width="50%" valign="top">
+
+### 🧭 [autopickskill](https://github.com/akashvoffi-design/Autopickskill)
+Picks the best AI-agent skills for a project while staying inside a token budget.
+
+`Python` `Antigravity` `Zero dependencies`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🚦 [Traffic Violation Logger](https://github.com/akashvoffi-design/Smart-Traffic-Violation-Logger)
+Officers log fines and search vehicle history. A QR code opens a read-only status page.
+
+`React` `Flask` `SQLite`
+
+</td>
+<td width="50%" valign="top">
+
+### 💰 [Smart Expense Tracker](https://github.com/akashvoffi-design/Smart-Expense-Tracker)
+Predicts expense categories, shows charts and exports PDF or CSV.
+
+`Django` `Chart.js` `ReportLab`
 
 </td>
 </tr>
 </table>
 
-## 🏢 &nbsp;Experience
-
-| 🗓️ Period | 💼 Role | 🏢 Company |
-| :-- | :-- | :-- |
-| May 2026 – Present | Python Project Intern · Data & Preprocessing Lead (Skin Disease Classification) | **Cybernaut Edtech** |
-| Apr – May 2026 | AI/ML Intern | **Litz Tech** |
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E10600,100:FFFFFF&height=2&section=header" width="100%"/>
-
-## 🚀 &nbsp;Featured Projects
+## 🚀 Featured AI Projects
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-### 🧘 MindPulse
-Full-stack AI mental wellness web app with **84%** emotion recognition accuracy.
+### 🧘 [MindPulse](https://github.com/akashvoffi-design/Emotion-Based-Mental-Health-Monitoring-System)
+AI mental wellness app with voice chat, weekly insights and **84%** emotion recognition accuracy.
 
-`Deep Learning` `React` `Flask`
-
-</td>
-<td width="33%" valign="top">
-
-### 🕵️ ShadowHunt
-Real-time deepfake detection and identity verification with **91%** detection accuracy.
-
-`Computer Vision` `OpenCV` `PyTorch`
+`Gemini` `React` `Flask`
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-### 🎙️ SORA AI Agent
-Voice-controlled laptop AI agent with speech input and LLM-driven actions.
+### 🕵️ [ShadowHunt](https://github.com/akashvoffi-design/Shadow-Hunt)
+Deepfake detection and identity verification with **91%** detection accuracy.
 
-`Whisper` `Claude API` `LiveKit`
+`Computer Vision` `dlib` `Flask`
 
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-### 🔍 Docs Hybrid Search RAG
-Full-stack RAG app for querying internal documents with hybrid keyword + vector search and local embeddings.
+### 🎙️ [SORA AI Agent](https://github.com/akashvoffi-design/SORA-AI-agent-)
+Voice assistant that can hear, see the screen and control your computer.
 
-`Next.js` `Supabase pgvector` `Groq Llama 3` `LangChain`
-
-[🔗 View Repo](https://github.com/akashvoffi-design/internal-docs-rag)
+`Python` `Gemini 2.5 Live API`
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-### 🤖 Agentic RAG
-Agentic RAG architecture with tool-using agents and streaming responses.
+### 🔍 [Docs Hybrid Search RAG](https://github.com/akashvoffi-design/hybrid-search-RAG-over-Internal-Doce)
+Ask questions about internal documents using keyword and vector search.
 
-`FastAPI` `LangChain` `ChromaDB` `React`
+`Next.js` `Supabase pgvector` `Groq Llama 3`
 
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌙 [Sleep Quality Predictor](https://github.com/akashvoffi-design/Sleep-Quality-Predictor)
+Full-stack sleep health analysis. Best model reached **98.7%** accuracy.
+
+`scikit-learn` `Next.js` `Flask`
+
+</td>
+<td width="50%" valign="top">
 
 ### 🩺 Skin Disease Classification
-Team project classifying skin lesions from dermoscopic images (HAM10000). I led data & preprocessing.
+Team project on the HAM10000 skin images. I led data and preprocessing.
 
 `CNN` `TensorFlow` `Keras`
 
 </td>
 </tr>
-<tr>
-<td width="33%" valign="top">
-
-### 🛒 Smart Shopping Cart
-Automated-checkout cart using computer vision and IoT sensors.
-
-`YOLOv8` `HX711` `MQTT` `PostgreSQL`
-
-</td>
-<td width="33%" valign="top">
-
-### 🔥 EmberWatch AI
-Forest fire early-warning dashboard fed by ESP32 sensor nodes.
-
-`ESP32` `IoT` `Dashboard`
-
-</td>
-<td width="33%" valign="top">
-
-### 🈶 JLPT RL Scheduler
-RL-based vocabulary scheduler that adapts Japanese study sessions.
-
-`DQN` `Gymnasium` `Supabase` `React`
-
-</td>
-</tr>
 </table>
 
-**More:** 😴 Sleep Quality Predictor (ML + React/Flask) · 🎬 IMDb Rating Scraper (Selenium, Pandas) · ₿ Crypto Price Tracker (Python)
+<details>
+<summary><b>More projects</b> (click to open)</summary>
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E10600,100:FFFFFF&height=2&section=header" width="100%"/>
+| Project | What it does | Tools |
+| :-- | :-- | :-- |
+| 🤖 Agentic RAG | Tool-using agents with streaming answers | FastAPI, LangChain, ChromaDB, React |
+| 🔥 EmberWatch AI | Forest fire early-warning dashboard | ESP32, IoT |
+| 🈶 JLPT RL Scheduler | Adapts Japanese vocabulary study | DQN, Gymnasium, Supabase, React |
+| 📊 [Superstore Dashboard](https://github.com/akashvoffi-design/SUPERSTORE-SALES-PERFORMANCE-DASHBOARD) | Sales performance analysis | Power BI |
+| 🎬 IMDb Rating Scraper | Collects movie ratings | Selenium, Pandas |
+| ₿ [Crypto Price Tracker](https://github.com/akashvoffi-design/Cryptocurrency-Price-Tracker) | Tracks coin prices | Python |
 
-## 🛠️ &nbsp;Tech Stack
+</details>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=EE0302&height=2" width="100%"/>
+
+## 🛠️ Tech Stack
 
 <div align="center">
 
-**🐍 Languages**<br/>
-<img src="https://skillicons.dev/icons?theme=dark&i=py,java,cpp,r,html,css,js" />
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?theme=light&i=py,java,cpp,r,ts,js,html,css" alt="Languages"/>
 
-<br/>
+**AI and Data**<br/>
+<img src="https://skillicons.dev/icons?theme=light&i=tensorflow,pytorch,sklearn,opencv" alt="AI tools"/>
 
-**🤖 AI / ML / Data Science**<br/>
-<img src="https://skillicons.dev/icons?theme=dark&i=tensorflow,pytorch,sklearn,opencv" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="48" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="48" />
+**Frameworks and IoT**<br/>
+<img src="https://skillicons.dev/icons?theme=light&i=react,nextjs,vite,django,flask,fastapi,nodejs,arduino" alt="Frameworks"/>
 
-<br/>
-
-**⚙️ Frameworks & Tools**<br/>
-<img src="https://skillicons.dev/icons?theme=dark&i=react,nextjs,fastapi,flask,nodejs,docker,gcp" /> <img src="https://api.iconify.design/logos/microsoft-power-bi.svg" height="48" />
-
-<br/>
-
-**🗄️ Databases**<br/>
-<img src="https://skillicons.dev/icons?theme=dark&i=mysql,mongodb,sqlite,supabase,postgres" />
-
-<br/>
-
-**🎨 Dev & Design**<br/>
-<img src="https://skillicons.dev/icons?theme=dark&i=git,github,vscode" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="48" /> <img src="https://api.iconify.design/logos/adobe-lightroom.svg" height="48" />
+**Databases and Tools**<br/>
+<img src="https://skillicons.dev/icons?theme=light&i=mysql,mongodb,sqlite,supabase,postgres,docker,gcp,git,github,vscode" alt="Databases and tools"/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E10600,100:FFFFFF&height=2&section=header" width="100%"/>
-
-## 📊 &nbsp;GitHub Analytics
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=akashvoffi-design&show_icons=true&count_private=true&bg_color=0D0D0D&title_color=FF3B3B&text_color=FFFFFF&icon_color=FF3B3B&border_color=E10600&border_radius=12" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akashvoffi-design&layout=compact&bg_color=0D0D0D&title_color=FF3B3B&text_color=FFFFFF&border_color=E10600&border_radius=12" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=akashvoffi-design&show_icons=true&bg_color=FEFDFA&title_color=EE0302&text_color=111111&icon_color=0A3FD1&border_color=EE0302&border_radius=12" height="165" alt="GitHub stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akashvoffi-design&layout=compact&bg_color=FEFDFA&title_color=EE0302&text_color=111111&border_color=EE0302&border_radius=12" height="165" alt="Top languages"/>
 
-<img src="https://streak-stats.demolab.com?user=akashvoffi-design&background=0D0D0D&ring=FF3B3B&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FF3B3B&currStreakLabel=FF3B3B&sideLabels=FFFFFF&dates=CCCCCC&stroke=E10600&border=E10600&border_radius=12" />
+<img src="https://streak-stats.demolab.com?user=akashvoffi-design&background=FEFDFA&ring=EE0302&fire=EE0302&currStreakNum=111111&sideNums=111111&currStreakLabel=EE0302&sideLabels=111111&dates=555555&stroke=EE0302&border=EE0302&border_radius=12" alt="Contribution streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=akashvoffi-design&bg_color=0D0D0D&color=FF3B3B&line=E10600&point=FFFFFF&area=true&area_color=E10600&hide_border=true" width="95%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=akashvoffi-design&bg_color=FEFDFA&color=111111&line=EE0302&point=0A3FD1&area=true&area_color=EE0302&hide_border=true" width="95%" alt="Activity graph"/>
 
 </div>
 
-## 🏆 &nbsp;Achievements
+## 🏆 Achievements and Certificates
+
+| | Award or certificate |
+| :-: | :-- |
+| 🥇 | Best Supportive Student Award, NextGen 2K26 |
+| 🥈 | 2nd Place, Code Relay |
+| 🤖 | IBM SkillsBuild: Artificial Intelligence Fundamentals (Dec 2026) |
+| 🦀 | Linux Foundation: Getting Started with Rust, LFEL1002 (Dec 2026) |
+| 📜 | IBM ML Certification and Tech Trio Certification |
+| 🇯🇵 | JLPT N3, Japan Foundation, 2026 |
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=akashvoffi-design&theme=radical&no-frame=true&no-bg=true&margin-w=8&row=1" />
-
-</div>
-
-- 🥇 **Best Supportive Student Award** — NextGen 2K26
-- 🥈 **2nd Place** — Code Relay
-- 📜 **IBM ML Certification** · **Tech Trio Certification**
-- 🇯🇵 **JLPT N3** — Japan Foundation, 2026
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E10600,100:FFFFFF&height=2&section=header" width="100%"/>
-
-## 🌐 &nbsp;Let's Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-E10600?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/akash-tech-ai)
-[![Instagram](https://img.shields.io/badge/Instagram-E10600?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_.aakaashhhhh)
-[![X](https://img.shields.io/badge/X-E10600?style=for-the-badge&logo=x&logoColor=white)](https://x.com/px_Akash)
-[![Gmail](https://img.shields.io/badge/Gmail-E10600?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akash.voffi@gmail.com)
-
-<br/>
+### 🤝 Let’s build something together
 
 [![](https://visitcount.itsvg.in/api?id=akashvoffi-design&icon=1&color=2)](https://visitcount.itsvg.in)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFFFFF,50:E10600,100:0D0D0D&height=110&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=EE0302&height=110&section=footer" width="100%"/>
 
 </div>
